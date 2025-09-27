@@ -103,7 +103,7 @@ function handleValidationError(error) {
         case 'Invalid email format':
             document.getElementById('emailError').textContent = error.message;
             break;
-        // TODO: Add case for 'Password must be at least 8 characters long' error
+        // TODO: Add case for 'Password must be at least 8 characters longg' error
         case 'Password must be at least 8 characters long':
             document.getElementById('passwordError').textContent = error.message;
             break;
